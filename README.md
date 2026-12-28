@@ -1,36 +1,43 @@
 # ORBITRA'26 – ESP32-Based CubeSat Prototype
 
-A hands-on CubeSat prototype developed as part of **ORBITRA'26**, organized by the Drone & IoT Club, Madan Mohan Malaviya University of Technology (MMMUT).
+A hands-on CubeSat prototype developed during **ORBITRA'26**, organized by the Drone & IoT Club, Madan Mohan Malaviya University of Technology (MMMUT).
 
-This repository documents the hardware implementation, ESP32 programming, sensor integration, and technical work carried out during the project.
+This project involved building and assembling a physical ESP32-based CubeSat prototype, integrating sensors, implementing embedded communication, and exploring telemetry visualization.
 
 ## 🚀 Project Overview
 
-The project involved building and assembling a physical CubeSat prototype using an ESP32 and electronic sensors to demonstrate embedded systems and telemetry concepts.
+The prototype demonstrates an embedded telemetry system using ESP32 microcontrollers and multiple sensor modules to collect environmental, motion, pressure, and location-related data.
 
-The prototype involved hardware integration, microcontroller programming, sensor interfacing, and telemetry visualization.
+The system uses an onboard ESP32 transmitter and a ground-station ESP32 receiver to establish wireless communication.
 
-## 🔧 Hardware & Components
+## 🔧 Hardware Components
 
-- ESP32 Development Board
-- BMP Sensor
-- MPU6050 / IMU Sensor
-- MQ-2 Gas Sensor
-- Ultrasonic Sensor
-- I2C LCD Display
-- GPS Module (NEO-6M)
-- Battery Management System (BMS)
-- Supporting electronic components and connections
+| Component | Function |
+|---|---|
+| ESP32 Development Board | Main microcontroller |
+| MPU6050 | Accelerometer and gyroscope |
+| BMP280 | Atmospheric pressure and altitude estimation |
+| DHT11 | Temperature and humidity measurement |
+| NEO-6M GPS | Location and GPS data |
+| 2S Li-ion Battery Pack | Power supply |
+| 2S BMS | Battery protection |
+| LM2596 Buck Converter | Voltage regulation |
 
-*Note: Component list should reflect the components actually used in the final prototype.*
+## 💻 Technologies Used
 
-## 💻 Software & Technologies
-
-- Arduino IDE
 - Embedded C/C++
 - ESP32
-- Serial Communication
+- Arduino IDE
+- ESP-NOW communication
+- UART and I2C
 - NASA Open MCT – Open-source telemetry visualization framework
+
+## ⚙️ System Architecture
+
+1. **Data Acquisition:** Sensor modules collect environmental, motion, pressure, and GPS data.
+2. **Data Processing:** The onboard ESP32 reads and processes sensor information.
+3. **Wireless Communication:** ESP32 transmitter sends data to the ground-station receiver using ESP-NOW.
+4. **Telemetry Visualization:** Telemetry data is used for monitoring and visualization through NASA Open MCT.
 
 ## 📂 Repository Structure
 
@@ -50,32 +57,23 @@ ORBITRA/
 └── README.md
 ```
 
-## ⚡ My Contributions
+## 👩‍💻 My Contributions
 
 - Built and assembled the physical ESP32-based CubeSat prototype.
-- Worked on ESP32 transmitter and receiver programming.
-- Contributed to hardware integration, sensor interfacing, and debugging.
+- Contributed to ESP32 transmitter and receiver programming.
+- Worked on sensor interfacing, hardware integration, and debugging.
 - Prepared technical documentation and a presentation explaining component details, ESP32 pin mappings, and hardware connections.
 - Worked with telemetry visualization using NASA Open MCT.
 - Supported junior participants during hardware assembly and implementation.
 
-## 📸 Hardware Documentation
 
-Actual prototype photographs, hardware assembly images, testing evidence, and technical presentation:
+## 📌 Project Details
 
-**[View Project Documentation – Google Drive](PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE)**
-
-## 🛰️ Telemetry Visualization
-
-NASA Open MCT was used as an open-source framework for visualizing telemetry data.
-
-## 👩‍💻 Project Context
-
-**Project:** ORBITRA'26 – ESP32-Based CubeSat Prototype  
-**Organization:** Drone & IoT Club, MMMUT  
-**Role:** Technical Volunteer  
-**Duration:** 27–29 October 2026
+- **Project:** ORBITRA'26 – ESP32-Based CubeSat Prototype
+- **Organization:** Drone & IoT Club, MMMUT
+- **Role:** Technical Volunteer
+- **Duration:** 27–29 October 2026
 
 ---
 
-*This repository documents my hands-on contributions to the ORBITRA'26 CubeSat prototype.*
+This repository documents my hands-on contributions to the ORBITRA'26 CubeSat prototype, focusing on embedded programming, hardware integration, and telemetry systems.
